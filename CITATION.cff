@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you refer to this study, please cite the article."
+title: "Bearing_RUL: onset rules, degradation labels and remaining-useful-life evaluation in run-to-failure bearing data"
+abstract: >-
+  Project page of the article "Effect of Onset Rules and Their Implementation on Degradation Labels and Remaining-Useful-Life Evaluation in Run-to-Failure Bearing Data": overview, framework, main results and the ORD-4 reporting checklist.
+authors:
+  - name: "Anh Nguyen Vu Minh"
+  - name: "Cao-Phuc Ha"
+  - name: "Nguyen Le Thai"
+  - name: "Huu-Tho Nguyen"
+  - name: "Phu-Nguyen Le"
+date-released: "2026-12-09"
+url: "https://github.com/anhnvm-ai/Bearing_RUL"
+keywords:
+  - bearing prognostics
+  - degradation onset
+  - first prediction time
+  - remaining useful life
+  - run-to-failure data
+  - statistical process control
+preferred-citation:
+  type: unpublished
+  title: "Effect of Onset Rules and Their Implementation on Degradation Labels and Remaining-Useful-Life Evaluation in Run-to-Failure Bearing Data"
+  authors:
+    - name: "Anh Nguyen Vu Minh"
+    - name: "Cao-Phuc Ha"
+    - name: "Nguyen Le Thai"
+    - name: "Huu-Tho Nguyen"
+    - name: "Phu-Nguyen Le"
+  year: 2026
+  notes: "Manuscript under review"
