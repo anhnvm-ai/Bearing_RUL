@@ -147,7 +147,7 @@ How to use it:
 
 ## Materials
 
-This repository is a project page: it holds an overview of the study and the figures of the article, not the analysis code. The code, derived labels, configurations, model settings and full results are available to the editor and reviewers on request; please write to the address under [Contact](#contact).
+This repository is a project page: it holds an overview of the study and the figures of the article, not the analysis code. The configurations, model settings and full results are in the supplementary material of the article. The code, the derived labels and the dated analysis plan are available from the authors on request; please write to the address under [Contact](#contact).
 
 ## Repository structure
 
